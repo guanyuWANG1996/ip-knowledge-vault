@@ -57,3 +57,9 @@ Thumbs.db
 .claude/hooks/last-run.log
 .claude/sessions/
 agent-transcripts/
+
+# === Obsidian 工具痕迹（用户不应看到 / 无功能影响）===
+# .obsidianignore：孤儿配置文件（Obsidian 与 show-hidden-files 插件均不读取它）
+# AGENTS.md：CLAUDE.md 的软链，由 Cursor 用户在 Cursor 接入指南 Step 3.3 自行创建
+.obsidianignore
+AGENTS.md
