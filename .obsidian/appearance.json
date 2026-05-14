@@ -1,0 +1,9 @@
+{
+  "cssTheme": "Maple",
+  "theme": "system",
+  "enabledCssSnippets": [
+    "claudian_ui"
+  ],
+  "nativeMenus": true,
+  "accentColor": ""
+}

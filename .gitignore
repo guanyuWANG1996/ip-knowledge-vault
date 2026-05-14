@@ -1,0 +1,59 @@
+# =============================================================
+# IP 知识库 Vault - 公开仓库 .gitignore
+# 目标：分发干净的"骨架 + SKILL + 指南 + 模板"，过滤所有个性化数据
+# =============================================================
+
+# === 系统垃圾 ===
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# === 个人项目数据（一个 IP 一个文件夹）===
+项目_*/
+
+# === 个性化素材：保留目录骨架（.gitkeep），忽略内容 ===
+归档/*
+!归档/.gitkeep
+
+对标收集/*
+!对标收集/.gitkeep
+
+原始素材/*
+!原始素材/.gitkeep
+!原始素材/image/
+原始素材/image/*
+!原始素材/image/.gitkeep
+!原始素材/media/
+原始素材/media/*
+!原始素材/media/.gitkeep
+!原始素材/reports/
+原始素材/reports/*
+!原始素材/reports/.gitkeep
+
+# === 内部开发文档（不对外分发）===
+.架构与测试/
+
+# === Claudian 主配置目录（含 API key + 会话记录 + 本地缓存）===
+.claudian/
+
+# === Cursor 客户端（IDE 接入由用户按指南自配）===
+.cursor/
+
+# === Obsidian 个人窗口状态 ===
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+.obsidian/hotkeys.json
+
+# === 含敏感数据的插件个人配置 ===
+.obsidian/plugins/claudian/data.json
+
+# === QMD 本地索引兜底（正常装在用户 HOME，不在 vault 内）===
+.cache/
+
+# === Claude 本地状态（hook 日志 + 会话 + transcript）===
+.claude/hooks/last-run.log
+.claude/sessions/
+agent-transcripts/

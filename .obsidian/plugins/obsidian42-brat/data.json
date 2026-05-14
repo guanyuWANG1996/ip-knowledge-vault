@@ -1,0 +1,39 @@
+{
+  "pluginList": [
+    "polyipseity/obsidian-show-hidden-files",
+    "SmartAndPoint/obsidian-claude-code",
+    "buzuweidao/Export-Image-XHS",
+    "YishenTu/claudian"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "polyipseity/obsidian-show-hidden-files",
+      "version": "latest"
+    },
+    {
+      "repo": "SmartAndPoint/obsidian-claude-code",
+      "version": ""
+    },
+    {
+      "repo": "buzuweidao/Export-Image-XHS",
+      "version": ""
+    },
+    {
+      "repo": "YishenTu/claudian",
+      "version": ""
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "globalTokenName": "bert",
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": false,
+  "allowIncompatiblePlugins": false
+}
